@@ -12,4 +12,4 @@ A dark-theme three-column browser workbench for experimenting with Groq-hosted L
 Open `index.html` directly in any modern browser — no build step required.
 
 ## Live Demo
-https://ayush882244-crypto.github.io/portfolio-v2/demos/llm-playground/
+https://ayush882244-crypto.github.io/Ayush-portfolio/demos/llm-playground/
